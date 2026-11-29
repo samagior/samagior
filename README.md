@@ -1,3 +1,12 @@
+<p align="left">
+  <a href="https://github.com/Aggio-Labs">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/aggio-labs_complet_blanc-sur-bleu.svg">
+      <img src="assets/aggio-labs_complet_bleu-sur-blanc.svg" alt="Aggio Labs" width="240">
+    </picture>
+  </a>
+</p>
+
 ### Hi there 👋
 
 My name is Samuel Martineau, 
